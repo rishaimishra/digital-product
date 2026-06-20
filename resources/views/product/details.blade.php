@@ -160,7 +160,7 @@
             @if($product->product_image && file_exists("storage/app/public/product/" . $product->product_image))
               <img src="{{ asset('storage/app/public/product/' . $product->product_image) }}" alt="{{ $product->product_name }}" class="product-details-img">
             @else
-              <img src="{{ asset('public/assets/img/landing-page-mockup.png') }}" alt="Default Product Image" class="product-details-img">
+              <img src="{{ asset('assets/img/landing-page-mockup.png') }}" alt="Default Product Image" class="product-details-img">
             @endif
           </div>
         </div>

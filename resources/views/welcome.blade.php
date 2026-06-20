@@ -167,7 +167,7 @@
           <!-- About Illustration -->
           <div class="col-lg-5 text-center mb-5 mb-lg-0">
             <div class="about-illustration-wrapper">
-              <img src="{{asset('public/why.jpg')}}" alt="3D character of developer working on laptop" class="about-illustration" loading="lazy">
+              <img src="{{asset('why.jpg')}}" alt="3D character of developer working on laptop" class="about-illustration" loading="lazy">
             </div>
           </div>
           
