@@ -21,7 +21,7 @@
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
   
   <!-- Custom Stylesheet -->
-  <link rel="stylesheet" href="{{asset('public/css/style.css')}}">
+  <link rel="stylesheet" href="{{asset('css/style.css')}}">
 </head>
 <body>
 
@@ -95,7 +95,7 @@
           <!-- Hero Illustration Graphic -->
           <div class="col-lg-6 text-center mt-5 mt-lg-0">
             <div class="hero-illustration-wrapper">
-              <img src="{{asset('public/banner.jpg')}}" alt="DevStore Laptop code mockup showing high fidelity coding environment with plant and mug elements" class="hero-illustration" loading="eager">
+              <img src="{{asset('banner.jpg')}}" alt="DevStore Laptop code mockup showing high fidelity coding environment with plant and mug elements" class="hero-illustration" loading="eager">
             </div>
           </div>
           
